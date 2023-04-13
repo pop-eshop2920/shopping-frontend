@@ -22,6 +22,7 @@ Install the dependencies:
 
 ```bash
 npm install
+pnpm i
 ```
 
 ### Development
@@ -30,6 +31,7 @@ Start the development server with HMR:
 
 ```bash
 npm run dev
+pnpm run dev
 ```
 
 Your application will be available at `http://localhost:5173`.
@@ -40,6 +42,7 @@ Create a production build:
 
 ```bash
 npm run build
+pnpm run build
 ```
 
 ## Deployment
@@ -85,3 +88,5 @@ This template comes with [Tailwind CSS](https://tailwindcss.com/) already config
 ---
 
 Built with ❤️ using React Router.
+
+pnpm dlx shadcn@latest add <component>
